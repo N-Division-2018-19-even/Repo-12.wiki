@@ -60,13 +60,13 @@ Establish Functions.
 |Observation and lit survey                                              |                Requirements                   |
 |------------------------------------------------------------------------|:---------------------------------------------:|
 |1.The bot should detect the obstacle                                    |                 IR SENSOR                     |
-|2.For the movement of the bot it should understand the gestures         |        ACCELERATOR  AND GYROSCOPE SENSOR    |
-|3.For picking up and dropping the desired product,the weight of the desired product should be less than 1 kg.    |
-                                 |                WEIGHT SENSOR                  |
-|4.The bot should sense the gestures within the desired range , 1mts to  |
-  2mts.                                                                  |              SUPERSONIC SENSOR                |
-|5.Since the bot has to pick and place the product it has to be supplied |
-   with power supply.                                                    |                   BATTERY                     |
+|2.For the movement of the bot it should understand the gestures         |        ACCELERATOR  AND GYROSCOPE SENSOR      |
+|3.For picking up and dropping the desired product,the weight of the 
+desired product should be less than 1 kg.                                |               WEIGHT SENSOR                   |               
+|4.The bot should sense the gestures within the desired range , 1mts to   
+  2mts.                                                                  |               SUPERSONIC SENSOR               | 
+|5.Since the bot has to pick and place the product it has to be supplied 
+   with power supply.                                                    |                    BATTERY                    | 
 
 IDENTIFY CLIENTS OBJECTIVE
 
