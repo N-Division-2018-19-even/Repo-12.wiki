@@ -109,24 +109,26 @@ PREPARING LIST OF DESIGN OBJECTIVES
 
 PRIORITIZE THE IDENTIFIED DESIGN OBJECTIVES.
 
+objective|pick&place|mobility|user friendly|battery|area of operation|
+-|-|-|-|-|-|
+pick&place| | | | | |
+mobility| | | | | |
+user friendly| | | | | |
+battery| | | | | |
+area of operation| | | | | |
 
-|OBJECTIVE    |  PORTABILITY  |   FUNCTION  |   BATTERY        |  EASY TO USE          |
-|-----------  |:-------------:|:-----------:|:----------------:|:---------------------:|                
-|PORTABILITY  |      **       |    0        |    0             |    1                  |
-|FUNCTION     |      1        |    **       |    0             |    1                  |
-|BATTERY      |     1         |    1        |    **            |    1                  |
-|EASY TO USE  |   0           |   0         |    0             |     **                |
+
 
 
 RANK 
 
-1.BATTERY. 
+1. 
 
-2.FUNCTION.
+2.
 
-3.PORTABILITY.
+3.
 
-4.EASY TO USE.
+4.
 
 PROBLEM DEFINITION VERSION 1.1
 
