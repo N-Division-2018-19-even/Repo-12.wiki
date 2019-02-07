@@ -16,4 +16,16 @@
 
 6.Notify/light when task is completed.
 
-7.analyse whether the desired place where the object is to be kept is within the range or not.
+7.Analyse whether the desired place where the object is to be kept is within the range or not.
+
+## User interaction-system behaviour table
+
+
+User interaction|System behaviour  
+-|-
+1.Switch on the gesture based hand and pick up robotics.|  Hand and pick up robotics will be active/on and energy start                                                                           
+ flowing.                                                       
+2.Hand gesture to move robot.|  Robot will move according to gesture.
+3.Give gesture command to pick things up.|Robotic hand will pick object up after analysing the dimension and weight of the object if the conditions are not favourable it will saw some message like heavy weight etc.
+4.Gesture command to move in desired place.| machine  goes to desired location and if the desired location is far away from the range it will print some message. 
+5.Gesture command to drop the object.|Robotic hand will drop the object and notify the completion of process by giving some light or notification.
