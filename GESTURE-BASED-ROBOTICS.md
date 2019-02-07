@@ -36,6 +36,14 @@ Establish Functions.
 
 OBSERVATION AND LIT SURVEY|REQUIREMENTS
 -|-
+1.From client requirements|The bot should pick the object.
+2.As mentioned from client about weight|Bot should weigh less than 3kgs.
+3.As mentioned from client about size|Bot should have a approximate size of (30*20)cms.
+4.As mentioned about cost|Bot should cost less than 4000 rupees.
+5.The bot should be good in design and user friendly|Bot should have a good design and it should be easy to use and interactive.
+6.The bot should detect the obstacle|Ir sensor.
+7.For the movement of the bot it should understand the gestures.
+8.since the bot has to pick and place the product it has to be supplied with constant power supply|Electrical supply.
 1.The bot should detect the obstacle.|IR SENSOR                     
 2.For the movement of the bot it should understand the gesture.|ACCELEROMETER  AND GYROSCOPE SENSOR    
 3.For picking up and dropping the desired product,the weight of the deisred product should be less than 1kg.|WEIGHT SENSOR                                                       
@@ -59,6 +67,7 @@ PREPARING LIST OF DESIGN OBJECTIVES
 
 6.The bot should be good in appearance.
 
+7.The bot should move in hard terrain and rough places.
 
 PRIORITIZE THE IDENTIFIED DESIGN OBJECTIVES.
 
