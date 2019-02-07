@@ -34,17 +34,13 @@ Establish Functions.
 
 6.The bot should be free to move around.
 
-
-|Observation and lit survey                                              |                Requirements                   |
-|------------------------------------------------------------------------|:---------------------------------------------:|
-|1.The bot should detect the obstacle                                    |                 IR SENSOR                     |
-|2.For the movement of the bot it should understand the gestures         |        ACCELEROMETER  AND GYROSCOPE SENSOR    |
-|3.For picking up and dropping the desired product,the weight of the     |
-|  deisred product should be less than 1kg.                              |                WEIGHT SENSOR                  |
-|4.The bot should sense the gesturs within the desired range ie 1mts to  |
-|  2mts.                                                                 |                IR SENSOR                      |
-|5.Since the bot has to pick and place the product it has to be supplied |
-|  with power supply.                                                    |             Electric supply                   |
+OBSERVATION AND LIT SURVEY|REQUIREMENTS
+-|-
+1.The bot should detect the obstacle.|IR SENSOR                     
+2.For the movement of the bot it should understand the gesture.|ACCELEROMETER  AND GYROSCOPE SENSOR    
+3.For picking up and dropping the desired product,the weight of the deisred product should be less than 1kg.|WEIGHT SENSOR                                                       
+4.The bot should sense the gestures within the desired range i.e 1mts to 2mts.|IR SENSOR                                                                                              
+5.Since the bot has to pick and place the product it has to be supplied with power supply.|ELECTRIC SUPPLY                                                                      
 
 IDENTIFY CLIENTS OBJECTIVE
 
@@ -65,13 +61,13 @@ The bot should be good in appearance.
 
 PRIORITIZE THE IDENTIFIED DESIGN OBJECTIVES.
 
+OBJECTIVE|RUGGED|APPEARANCE|INTERACTIVE|USER FRIENDLY
+-|-|-|-|-
+RUGGED|**|1|1|1
+APPEARANCE|0|**|0|0
+INTERACTIVE|0|1|**|0
+USER FRIENDLY|1|0|1|**
 
-|OBJECTIVE      |    RUGGED     |  APPEARANCE|   INTERACTIVE     |  USER FRIENDLY        |
-|---------------|:-------------:|:-----------:|:----------------:|:---------------------:|                
-| INTERACTIVE   |      0        |    1        |    **            |    0                  |
-| USER FRIENDLY |      1        |    0        |    1             |    **                 |
-|  APPEARANCE   |      0        |    **       |    0             |    0
-| RUGGED        |      **       |   1   |    1             |     1                |
 
 
 RANK 
@@ -86,17 +82,20 @@ RANK
 
 PROBLEM DEFINITION VERSION 1.1
 
-**DESIGN A MACHINE WHICH WORKS ON BATTERY ,WHICH PICKS AND DROPS A GIVEN PRODUCT WHICH IS PORTABLE AND USER FRIENDLY.**
+**DESIGN A MACHINE WHICH WORKS ON BATTERY,WHICH PICKS AND DROPS A GIVEN PRODUCT WHICH IS PORTABLE AND USER FRIENDLY.**
+
+
 
 IDENTIFY THE CONSTRAINTS
 
-1.COST OF MANUFACTURE SHOULD NOT EXCEED  RS 4000.
+1.cost of manufacture should not exceed RS 4000.
 
-2.THE SIZE OF THE BOT SHOULD BE (30*20)CMS.
+2.The size of the bot should be (30*20)cms
 
-3.THE WEIGHT OF THE BOT SHOULD BE 3KGS.
+3.The weight of the bot should be 3Kgs.
 
-4.THE BOT SHOULD DETECT THE OBSTACLES IF PRESENT.
+4.The bot should detect the obstacles if present. 
+
 
 PROBLEM DEFINITION VERSION 1.2.
 
@@ -104,15 +103,17 @@ PROBLEM DEFINITION VERSION 1.2.
 
 ESTABLISH FUNCTIONS.
 
-1.DETECTS AND CHANGES IT COURSE WHEN OBSTACLE IS TOO BIG.
+1.Detect and changes it's course when obstacle is too big.
 
-2.NOTIFY WHEN TASK IS COMPLETED.
+2.Notify when task is completed.
 
-3.MOVES IN THE GIVEN AREA OF CONSIDERATION.
+3.Moves in the given area of consideration.
 
-4.PICK AND PLACE THE OBJECT.
+4.pick and place the object.
 
-5.THE BOT SHOULD DETECT THE OBSTACLES AND NOTIFY.
+5.The bot should detect the obstacle and notify. 
+
+
 
 PROBLEM DEFINITION VERSION 1.3
 
