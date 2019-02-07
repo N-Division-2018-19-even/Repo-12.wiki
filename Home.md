@@ -45,19 +45,20 @@ OBSERVATION AND LIT SURVEY|REQUIREMENTS
 IDENTIFY CLIENTS OBJECTIVE
 
 PREPARING LIST OF DESIGN OBJECTIVES
- OBJECTIVES 
+ OBJECTIVES:- 
 
-The bot should be rugged.
+1.The bot should be rugged.
 
-The bot should be affordable.
+2.The bot should be affordable.
 
-The bot should be user friendly.
+3.The bot should be user friendly.
 
-The bot should be compatible with battery.
+4.The bot should be compatible with battery.
 
-The bot should be portable/mobile.
+5.The bot should be portable/mobile.
 
-The bot should be good in appearance.
+6.The bot should be good in appearance.
+
 
 PRIORITIZE THE IDENTIFIED DESIGN OBJECTIVES.
 
@@ -70,7 +71,7 @@ USER FRIENDLY|1|0|1|**
 
 
 
-RANK 
+RANK:- 
 
 1.RUGGED 
 
@@ -80,13 +81,14 @@ RANK
 
 4.APPEARANCE
 
+
 PROBLEM DEFINITION VERSION 1.1
 
 **DESIGN A MACHINE WHICH WORKS ON BATTERY,WHICH PICKS AND DROPS A GIVEN PRODUCT WHICH IS PORTABLE AND USER FRIENDLY.**
 
 
 
-IDENTIFY THE CONSTRAINTS
+IDENTIFY THE CONSTRAINTS:-
 
 1.cost of manufacture should not exceed RS 4000.
 
@@ -101,7 +103,8 @@ PROBLEM DEFINITION VERSION 1.2.
 
 **DESIGN A MACHINE WHICH WORKS ON BATTERY ,WHICH PICKS AND DROPS A GIVEN PRODUCT WHICH IS PORTABLE AND USER FRIENDLY,COST OF MANUFACTURE SHOULD BE LESS THAN RS 4000,SIZE SHOULD BE 30 * 20 CMS AND IT SHOULD SENSE/DETECT OBSTACLES AND WEIGHS LESS THAN 3KG.**
 
-ESTABLISH FUNCTIONS.
+
+ESTABLISH FUNCTIONS:-.
 
 1.Detect and changes it's course when obstacle is too big.
 
