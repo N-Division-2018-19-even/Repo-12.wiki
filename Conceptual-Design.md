@@ -28,3 +28,6 @@ User interaction|System behavior
 3.Give gesture command to pick things up.|Robotic hand will pick object up after analyzing the dimension and weight of the object if the conditions are not favorable it will saw some message like heavy weight etc.
 4.Gesture command to move in desired place.| machine  goes to desired location and if the desired location is far away from the range it will print some message. 
 5.Gesture command to drop the object.|Robotic hand will drop the object and notify the completion of process by giving some light or notification.
+
+## functional tree 
+![](https://github.com/N-Division-2018-19-even/Repo-12/blob/master/Screenshot%20(13).png?raw=true)
