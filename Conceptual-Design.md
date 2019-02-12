@@ -40,8 +40,8 @@ User interaction|System behavior
 **Morphological chart:**
 
 Function|Mean-1|Mean-2|Mean-3|Mean-4
--|-|-|-
+-|-|-|-|-
 Movements|Wheels|Belt drives|Chain drives|Gear drives
-Fixing nuts|Throgh Gesture| | 
-Interaction| | | 
-Detecting obstacles| | | 
+Fixing nuts|Throgh Gesture| | | 
+Interaction| | | |
+Detecting obstacles| | | | 
