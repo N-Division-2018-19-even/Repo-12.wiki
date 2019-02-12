@@ -34,3 +34,14 @@ User interaction|System behavior
 
 ## Glass box representation
 ![](https://github.com/N-Division-2018-19-even/Repo-12/blob/master/Screenshot%20(6).png?raw=true)
+
+
+
+**Morphological chart:**
+
+Function|Mean-1|Mean-2|Mean-3|Mean-4
+-|-|-|-
+Movements|Wheels|Belt drives|Chain drives|Gear drives
+Fixing nuts|Throgh Gesture| | 
+Interaction| | | 
+Detecting obstacles| | | 
