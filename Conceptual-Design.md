@@ -41,7 +41,8 @@ User interaction|System behavior
 
 Function|Mean-1|Mean-2|Mean-3|Mean-4
 -|-|-|-|-
-Movements|Wheels|Belt drives|Chain drives|Gear drives
-Fixing nuts|Throgh Gesture| | | 
-Interaction| | | |
-Detecting obstacles| | | | 
+Movement on land|Wheels|Gear drives|Belt drive|Chain drive
+Code and understanding the gesture|RF module|Bluetooth|Radio module|Accelerometer Gyro  
+Picking and placing|JCB Holder|Gear drive picking|Robotic arm|
+Notifying|Beep|Led|Vibration| 
+Detecting|Sonar|IR sensor|Manual| 
