@@ -1,6 +1,6 @@
 # Black Box Representation
 
-![picture](https://github.com/N-Division-2018-19-even/Repo-12/blob/master/Screenshot%20(12).png)
+![](https://github.com/N-Division-2018-19-even/Repo-12/blob/master/Untitled.png?raw=true)
 
 ## List of main function of the hand and pick up gesture based robotics
 
