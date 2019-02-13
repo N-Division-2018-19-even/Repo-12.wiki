@@ -36,7 +36,7 @@ User interaction|System behavior
 
 
 
-# MORPHOLOGICAL CHART:
+## Morphological chart
 
 Function|Mean-1|Mean-2|Mean-3|Mean-4
 -|-|-|-|-
@@ -45,6 +45,8 @@ Code and understanding the gesture|RF module|Bluetooth|Radio module|Acceleromete
 Picking and placing|JCB Holder|Gear drive picking|Robotic arm|
 Notifying|Beep|Led|Vibration| 
 Detecting|Sonar|IR sensor|Manual|
+
+##Concept diagrams :thought_balloon:
 
 
 
