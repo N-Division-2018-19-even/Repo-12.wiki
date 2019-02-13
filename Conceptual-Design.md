@@ -46,7 +46,7 @@ Picking and placing|JCB Holder|Gear drive picking|Robotic arm|jaw gripper
 Notifying|Beep|Led|Vibration|sound 
 Detecting|Sonar|IR sensor|Manual|
 
-##Concept diagrams :thought_balloon:
+## Concept diagrams :thought_balloon:
 
 
 
