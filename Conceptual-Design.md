@@ -40,10 +40,10 @@ User interaction|System behavior
 
 Function|Mean-1|Mean-2|Mean-3|Mean-4
 -|-|-|-|-
-Movement on land|Wheels|Gear drives|Belt drive|Chain drive
+Movement on land|Wheels|Gear drives|stationary|Chain gear drive
 Code and understanding the gesture|RF module|Bluetooth|Radio module|Accelerometer Gyro  
-Picking and placing|JCB Holder|Gear drive picking|Robotic arm|
-Notifying|Beep|Led|Vibration| 
+Picking and placing|JCB Holder|Gear drive picking|Robotic arm|jaw gripper
+Notifying|Beep|Led|Vibration|sound 
 Detecting|Sonar|IR sensor|Manual|
 
 ##Concept diagrams :thought_balloon:
