@@ -49,5 +49,19 @@ Detecting|Sonar|IR sensor|Manual|
 
 
 **DESIGN-1**
+![](https://github.com/N-Division-2018-19-even/Repo-12/blob/master/IMG-20190213-WA0000.jpg?raw=true)
+
+**DESIGN-2**
+![](https://github.com/N-Division-2018-19-even/Repo-12/blob/master/IMG-20190213-WA0001.jpg?raw=true)
+
+**DESIGN-3**
+![](https://github.com/N-Division-2018-19-even/Repo-12/blob/master/IMG-20190213-WA0002.jpg?raw=true)
+
+**DESIGN-4**
+![](https://github.com/N-Division-2018-19-even/Repo-12/blob/master/IMG-20190213-WA0003.jpg?raw=true)
+
+**DESIGN-5**
+![](https://github.com/N-Division-2018-19-even/Repo-12/blob/master/IMG-20190213-WA0004.jpg?raw=true)
+
 
 
