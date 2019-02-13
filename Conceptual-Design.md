@@ -40,7 +40,7 @@ User interaction|System behavior
 
 Function|Mean-1|Mean-2|Mean-3|Mean-4
 -|-|-|-|-
-Movement on land|Wheels|Gear drives|stationary|Chain gear drive 
+Movement on land|Wheels|Gear drives|chain drive| gear drive 
 Picking and placing|JCB Holder|Gear drive picking|Robotic arm|jaw gripper
 Notifying|Beep|Led|Vibration|sound 
 Detecting|Sonar|IR sensor|Manual|
