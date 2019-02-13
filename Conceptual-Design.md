@@ -36,7 +36,7 @@ User interaction|System behavior
 
 
 
-## Morphological chart
+## Morphological chart  :chart_with_upwards_trend:	
 
 Function|Mean-1|Mean-2|Mean-3|Mean-4
 -|-|-|-|-
