@@ -12,11 +12,10 @@
 
 4.Detect the dimension and weight of the object to know whether it is capable of lifting the particular object or not.
 
-5.Withstand deformation and move in hard terrain.
 
-6.Notify/light when task is completed.
+5.Notify when task is completed.
 
-7.Analyse whether the desired place where the object is to be kept is within the range or not.
+6.Analyse whether the desired place where the object is to be kept is within the range or not.
 
 ## User interaction-system behavior table
 
@@ -37,7 +36,7 @@ User interaction|System behavior
 
 
 
-**MORPHOLOGICAL CHART:**
+# MORPHOLOGICAL CHART:
 
 Function|Mean-1|Mean-2|Mean-3|Mean-4
 -|-|-|-|-
