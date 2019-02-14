@@ -1,4 +1,4 @@
-**Weightage for stated objectives**:-
+# Weightage for stated objectives:-
 
 
 objectives|weightage
@@ -30,21 +30,21 @@ Total||6|34|32|
 
 
 
-**JUSTIFICATION OF PUGH CHART:-**
+# JUSTIFICATION OF PUGH CHART:-
 
 design no.|objective|score given|justification
 -|--|-|-
-1.|rugged||
-||user friendly||
-||interactive||
-|| appearance||
-|| portability||
+1.|rugged|-|
+||user friendly|+|
+||interactive|0|
+|| appearance|+|
+|| portability|0|
 ||||
-2.|rugged||
-||user friendly||
-||interactive||
-|| appearance||
-|| portability||
+2.|rugged|++|
+||user friendly|+|
+||interactive|0|
+|| appearance|++|
+|| portability|++|
 ||||
 3.|rugged||
 ||user friendly||
@@ -57,5 +57,65 @@ design no.|objective|score given|justification
 ||interactive||
 || appearance||
 || portability||
+
+
+# IDENTIFIED SUB SYSTEM LIST
+
+SI.NO|Sub system name
+-|-
+1.|coding and sensing
+2.|movement
+3.|storing
+4.|notifying
+
+
+# INTERACTION DETAIL
+
+
+**sub system 1** 
+
+ Interactions|sub system 2|sub system 3|sub system 4
+-|-|-|-
+Energy Interaction|yes|yes|yes
+Data Interaction|yes|yes|yes
+Material Interaction|no|no|yes
+Spacial interaction|yes|no|no
+
+
+
+**Sub system 2**
+
+Interactions|sub system 1|sub system 3|sub system 4
+-|-|-|-
+Energy Interaction|yes|yes|yes
+Data Interaction|yes|no|no
+Material Interaction|no|yes|no
+Spacial interaction|no|yes|no
+
+
+
+
+**Sub system 3**
+
+
+Interactions|sub system 1|sub system 2|sub system 4
+-|-|-|-
+Energy Interaction|yes|yes|yes
+Data Interaction|yes|no|yes
+Material Interaction|no|yes|no
+Spacial interaction|no|yes|no
+
+
+
+
+*Sub system 4**
+
+
+Interactions|sub system 1|sub system 2|sub system 3
+-|-|-|-
+Energy Interaction|yes|yes|yes
+Data Interaction|yes|no|yes
+Material Interaction|yes|no|no
+Spacial interaction|no|no|no
 
 
