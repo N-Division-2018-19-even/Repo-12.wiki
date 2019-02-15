@@ -108,7 +108,7 @@ Spacial interaction|no|yes|no
 
 
 
-*Sub system 4**
+**Sub system 4**
 
 
 Interactions|sub system 1|sub system 2|sub system 3
@@ -117,5 +117,9 @@ Energy Interaction|yes|yes|yes
 Data Interaction|yes|no|yes
 Material Interaction|yes|no|no
 Spacial interaction|no|no|no
+
+
+
+
 
 
