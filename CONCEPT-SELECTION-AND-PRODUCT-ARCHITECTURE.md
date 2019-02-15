@@ -34,7 +34,7 @@ Total||6|34|32|
 
 design no.|objective|score given|justification
 -|--|-|-
-1.|rugged|-|
+1.|rugged|5|
 ||user friendly|+|
 ||interactive|0|
 || appearance|+|
