@@ -32,7 +32,7 @@ User interaction|System behavior
 ![](https://github.com/N-Division-2018-19-even/Repo-12/blob/master/Screenshot%20(13).png?raw=true)
 
 ## Glass box representation
-![](https://github.com/N-Division-2018-19-even/Repo-12/blob/master/Screenshot%20(6).png?raw=true)
+![](https://user-images.githubusercontent.com/46956889/53033050-2f9bf700-3496-11e9-9012-ba441cdeb791.png)
 
 
 
