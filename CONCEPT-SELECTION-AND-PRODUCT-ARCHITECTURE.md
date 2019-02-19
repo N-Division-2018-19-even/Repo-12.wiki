@@ -60,7 +60,9 @@ design no.|objective|score given|justification
 
 
 
-**clustering of sub-function and functions in "GLASS BOX"**
+# clustering of sub-function and functions in to sub system in "GLASS BOX"
+
+
 ![](https://user-images.githubusercontent.com/46956889/53033050-2f9bf700-3496-11e9-9012-ba441cdeb791.png)
 
 # IDENTIFIED SUB SYSTEM LIST
