@@ -22,6 +22,8 @@ portability|5|+|+|-|datum
 +score||33|20|20|-
 -score||0|0|10|-
 Total||33|20|10|-
+## The best concept design is design 1
+![img20190307220528](https://user-images.githubusercontent.com/46954334/53977742-b7892e80-412f-11e9-8d06-8f0c04c60ce0.jpg)
 
 
 
