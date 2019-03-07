@@ -56,10 +56,8 @@ Detecting|Sonar|IR sensor|Manual|
 ![img20190307220544](https://user-images.githubusercontent.com/46954334/53973644-2615be80-4127-11e9-9e23-a33553151893.jpg)
 
 **DESIGN-3**
-![img20190307220611](https://user-images.githubusercontent.com/46954334/53973716-4776aa80-4127-11e9-9143-2f3237b66192.jpg)
-
-**DESIGN-4**
 ![img20190307220718](https://user-images.githubusercontent.com/46954334/53973814-742ac200-4127-11e9-92e3-de1f5c703fb7.jpg)
 
-
+**DESIGN-4**
+![img20190307220611](https://user-images.githubusercontent.com/46954334/53973716-4776aa80-4127-11e9-9143-2f3237b66192.jpg)
 
