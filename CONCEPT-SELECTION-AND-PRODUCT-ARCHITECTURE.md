@@ -5,8 +5,8 @@ objectives|weightage
 -|-
 1.rugged|8
 2.user friendly|7
-3.interactive|6
-4.appearance|7
+3.cost|5
+4.appearance|4
 5.portability|5
 
 
@@ -18,7 +18,7 @@ objectives|weightage|design-1|design-2|design-3|design-4
 -|-|-|-|-|-
 rugged|8|-|++|+|datum
 user friendly|7|+|+|+|datum
-interactive|6|0|0|0|datum
+cost|5|0|0|0|datum
 appearance|7|+|++|+|datum
 portability|5|0|++|++|datum
 +score||14|34|32|
