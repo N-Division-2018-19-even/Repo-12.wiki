@@ -63,10 +63,10 @@ design no.|objective|score given|justification
 
 SI.NO|Sub system name
 -|-
-1.|coding and sensing
-2.|movement
-3.|storing
-4.|notifying
+1.|Gesture sensor controller
+2.|movement in multiple direction
+3.|picking and placing object
+4.|notify
 
 
 # INTERACTION DETAIL
