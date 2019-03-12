@@ -1,4 +1,4 @@
-## BILL OF MATERIAL:
+## BILL OF MATERIAL::page_with_curl:
 sl No.|part name|material with which the part is made up of|description about part|quantity required|fabrication process if needed
 -|-|-|-|-|-
 1|reservoir|Acrylic sheet|tough high strength|1|cutting and bending
@@ -20,7 +20,7 @@ sl No.|part name|material with which the part is made up of|description about pa
 17|RF Module|-|recieve and trasmit signals|1|-
 18|Encoder decoder|-|HT12E,HT12D transmit and receive 12 bits of parallel data serially|1|-
 
-## BILL OF MATERIAL:
+## BILL OF MATERIAL::page_with_curl:
 sl No.|part name|material with which the part is made up of|description about part|quantity required|fabrication process if needed
 -|-|-|-|-|-
 1|micro controller|arduino mega|AT2560|1|-
