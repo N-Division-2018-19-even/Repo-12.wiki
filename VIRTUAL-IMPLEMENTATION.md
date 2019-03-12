@@ -37,4 +37,4 @@ sl No.|part name|material with which the part is made up of|description about pa
 10| Micro servo motor|-|360 degree|1|-
 11|gripper|metal|pick object|1|-
 12|relay module|-|standard relay module|1|-
-
+13|Servo motor Driver|-|PCA9685|1|-
