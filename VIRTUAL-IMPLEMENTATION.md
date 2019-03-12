@@ -5,7 +5,7 @@ sl No.|part name|material with which the part is made up of|description about pa
 2|housing of micro controller|acrylic sheet|-|1|laser cutting
 3|micro controller|arduino mega|AT2560|1|-
 4|wheels|rubber and metal|-|4|-
-5|dc geared motor|-|12 V,10 rpm|2|-
+5|dc geared motor|-|9 V,10 rpm|2|-
 6|motor driver|-|L298N|1|-
 7|battery|-|12 V power supply|1|-
 8|nuts|metal|-|-|-
