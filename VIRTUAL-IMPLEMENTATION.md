@@ -19,3 +19,19 @@ sl No.|part name|material with which the part is made up of|description about pa
 16|Smart gloves for hand gesture recognition|-|send signals for movement|1|-
 17|RF Module|-|recieve and trasmit signals|1|-
 18|Encoder decoder|-|HT12E,HT12D transmit and receive 12 bits of parallel data serially|1|-
+
+## BILL OF MATERIAL:
+sl No.|part name|material with which the part is made up of|description about part|quantity required|fabrication process if needed
+-|-|-|-|-|-
+1|micro controller|arduino mega|AT2560|1|-
+2|jumper wire pack M/M|copper and plastic|50 mm wire|2|-
+3|jumper wire pack M/F|copper and plastic|50 mm wire|1|-
+4|dc geared motor|-|12 V,10 rpm|1|-
+5|nuts|metal|-|-|-
+6|bolts|metal|-|-|-
+7|standard breadboard|-|5.5 cm*17 cm|1|-
+8|USB cable|-|connection of arduino with LAPTOP|1|-
+9|IR sensor|-|detect object|1|-
+10| Micro servo motor|-|360 degree|1|-
+11|gripper|metal|pick object|1|-
+12|relay module|-|standard relay module|1|-
