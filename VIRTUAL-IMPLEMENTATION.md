@@ -7,7 +7,7 @@ sl No.|part name|material with which the part is made up of|description about pa
 4|wheels|rubber and metal|-|4|-
 5|dc geared motor|-|9 V,10 rpm|2|-
 6|motor driver|-|L298N|1|-
-7|battery|-|12 V power supply|1|-
+7|battery|-|9 V power supply|1|-
 8|nuts|metal|-|-|-
 9|bolts|metal|-|-|-
 10|jumper wire pack M/M|copper and plastic|50 mm wire|2|-
