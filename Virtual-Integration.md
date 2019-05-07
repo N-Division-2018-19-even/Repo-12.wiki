@@ -1,5 +1,5 @@
 ## image of entire model:
-
+![Screenshot (32)](https://user-images.githubusercontent.com/46954334/57273331-f9ddd600-70b4-11e9-8f08-1ea914ecd4ac.png)
 
 ## Flow chart of entire system:
 
