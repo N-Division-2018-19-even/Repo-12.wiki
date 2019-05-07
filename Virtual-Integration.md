@@ -2,6 +2,7 @@
 ![Screenshot (32)](https://user-images.githubusercontent.com/46954334/57273331-f9ddd600-70b4-11e9-8f08-1ea914ecd4ac.png)
 
 ## Flow chart of entire system:
+![56864187-11de9700-69dd-11e9-8df0-c53de6b1207d](https://user-images.githubusercontent.com/46954334/57273423-5ccf6d00-70b5-11e9-8376-527829347e0d.png)
 
 
 ## circuit diagram of entire system:
