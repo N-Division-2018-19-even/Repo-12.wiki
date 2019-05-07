@@ -6,8 +6,8 @@ sl No.|part name|material with which the part is made up of|description about pa
 3|micro controller|arduino mega|AT2560|1|-
 4|wheels|rubber and metal|-|4|-
 5|dc geared motor|-|9 V,10 rpm|3|-
-6|motor driver|-|L298N|1|-
-7|battery|-|9 V power supply|1|-
+6|two channel relay|-|-|3|-
+7|battery|-|12 V power supply|1|-
 8|nuts|metal|-|-|-
 9|bolts|metal|-|-|-
 10|jumper wire pack M/M|copper and plastic|50 mm wire|2|-
@@ -15,12 +15,12 @@ sl No.|part name|material with which the part is made up of|description about pa
 12|standard breadboard|-|5.5 cm*17 cm|1|-
 13|switch|plastic|ON/OFF|1|-
 14|USB cable|-|connection of arduino with LAPTOP|1|-
-15|accelerometer|-|ADXL335,motion in 3 axis|1|-
-16|Smart gloves for hand gesture recognition|-|send signals for movement|1|-
+15|accelerometer|-|phone,motion in 3 axis|1|-
+16|app for gesture recognition|-|send signals for movement|1|-
 17|RF Module|-|recieve and trasmit signals|1|-
-18|Encoder decoder|-|HT12E,HT12D transmit and receive 12 bits of parallel data serially|1|-
-19|chasis|metal|base|1|-
-20|resistor and capacitor|-|-|-|-
+18|chasis|metal|base|1|-
+19|l-clamp|metal|-|4|-
+
 
 
 ## BILL OF MATERIAL::page_with_curl:
@@ -33,8 +33,6 @@ sl No.|part name|material with which the part is made up of|description about pa
 5|bolts|metal|-|-|-
 6|standard breadboard|-|5.5 cm*17 cm|1|-
 7|USB cable|-|connection of arduino with LAPTOP|1|-
-8|IR sensor|-|detect object|1|-
-9| Micro servo motor|-|360 degree|3|-
-10|gripper|metal|pick object|1|-
-11|relay module|-|standard relay module|1|-
-12|Servo motor Driver|-|PCA9685|1|-
+8| Micro servo motor|-|360 degree|3|-
+9|gripper|metal|pick object|1|-
+10|Servo motor Driver|-|PCA9685|1|-
