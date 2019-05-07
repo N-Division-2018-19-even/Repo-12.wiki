@@ -30,7 +30,7 @@ sl No.|part name|material with which the part is made up of|description about pa
 17|RF Module|-|recieve and trasmit signals|1|-
 18|chasis|metal|base|1|-
 19|l-clamp|metal|-|4|-
-20| Micro servo motor|-|360 degree|3|-
+20| Micro servo motor|-|360 degree|2|-
 21|gripper|metal|pick object|1|-
-22| 5 v battery source|-|-|-|-
+22| 5 v battery source|-|-|1|-
 
