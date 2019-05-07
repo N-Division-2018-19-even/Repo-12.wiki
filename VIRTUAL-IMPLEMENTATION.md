@@ -1,3 +1,11 @@
+# Subsystem 1:movement and lead screw machanism:
+## image of 3D model:
+## flow chart:
+## circuit diagram:
+![](https://user-images.githubusercontent.com/46954334/57272755-9f437a80-70b2-11e9-8852-78b03eb9359d.png)
+
+
+
 ## BILL OF MATERIAL::page_with_curl:
 sl No.|part name|material with which the part is made up of|description about part|quantity required|fabrication process if needed
 -|-|-|-|-|-
@@ -22,6 +30,12 @@ sl No.|part name|material with which the part is made up of|description about pa
 19|l-clamp|metal|-|4|-
 
 
+# subsystem 2:picking and placing
+## image of 3D model:
+## flow chart:
+## circuit diagram:
+
+![](https://user-images.githubusercontent.com/46954334/57272776-b4200e00-70b2-11e9-9b01-d92b1ada5b66.png)
 
 ## BILL OF MATERIAL::page_with_curl:
 sl No.|part name|material with which the part is made up of|description about part|quantity required|fabrication process if needed
