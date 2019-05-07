@@ -2,15 +2,25 @@
 ### things required:
 
 1:four wheels
+
 2:one metal Chassis
+
 3:three DC motor
+
 4:Four DC holders
+
 5:Two channel relay
+
 6: arduino
+
 7:male male and male female jumping wire 
-8:12 v battery
-9:5 thread rods
+
+8: battery(12 v)
+
+9:five thread rods
+
 10:nuts and bolts
+
 11: acrylic sheets
 
 ## fabrication plan:
