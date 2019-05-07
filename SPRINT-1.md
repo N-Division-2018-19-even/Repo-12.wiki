@@ -32,6 +32,8 @@ The bot moves forward, backward, right and left and also our acrylic sheet shoul
 
 ## built sub system photo:
 
+![WhatsApp Image 2019-05-07 at 11 30 19 (2)](https://user-images.githubusercontent.com/46954334/57275338-e3874880-70bb-11e9-9982-0a04428bd3f0.jpeg)
+
 ## functionality test report:
 Both the wheels moved in same direction and worked according to gesture give by mobile accelerometer and also lead screw machanism's motor move in anticlock wise and clock wise direction.
 
