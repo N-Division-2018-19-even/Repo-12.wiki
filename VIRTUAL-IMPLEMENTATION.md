@@ -1,5 +1,7 @@
 # Subsystem 1:movement and lead screw machanism:
 ## image of 3D model:
+
+![Screenshot (28)](https://user-images.githubusercontent.com/46954334/57273283-c69b4700-70b4-11e9-87ab-6f3a9e8736da.png)
 ## flow chart:
 ## circuit diagram:
 ![](https://user-images.githubusercontent.com/46954334/57272755-9f437a80-70b2-11e9-8852-78b03eb9359d.png)
@@ -32,6 +34,7 @@ sl No.|part name|material with which the part is made up of|description about pa
 
 # subsystem 2:picking and placing
 ## image of 3D model:
+![Screenshot (31)](https://user-images.githubusercontent.com/46954334/57273294-d61a9000-70b4-11e9-9c65-586632d3162d.png)
 ## flow chart:
 ## circuit diagram:
 
