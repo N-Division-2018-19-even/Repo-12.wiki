@@ -6,6 +6,8 @@
 
 ## circuit diagram of entire system:
 
+https://github.com/N-Division-2018-19-even/Repo-12/blob/master/Screenshot%20(26).png
+
 
 ## Bill of material of entire system:
 
