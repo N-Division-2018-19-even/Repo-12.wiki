@@ -10,12 +10,7 @@
 
 3.detect the obstacle and change its path when obstacle blocks its way.
 
-4.Detect the dimension and weight of the object to know whether it is capable of lifting the particular object or not.
-
-
-5.Notify when task is completed.
-
-6.Analyse whether the desired place where the object is to be kept is within the range or not.
+4.Notify when task is completed.
 
 ## User interaction-system behavior table
 
