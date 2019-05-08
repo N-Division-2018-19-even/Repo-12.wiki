@@ -20,6 +20,8 @@ Two acrylic sheet gripper hands which are connected to acrylic support by nut an
 
 ## built subsystem photo:
 
+![WhatsApp Image 2019-05-08 at 14 30 08](https://user-images.githubusercontent.com/46954334/57363122-fe31ee00-719d-11e9-9cc3-3416c96f2f73.jpeg)
+
 ## Functionality test report:
 
 after many attempts bot is able to do this things.
